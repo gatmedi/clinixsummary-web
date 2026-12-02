@@ -802,8 +802,10 @@ section {
 
 .hero-layout {
     display: grid;
-    grid-template-columns: 1fr 1.71875fr; 
-    gap: 80px;
+    /* The hero photo is a portrait (the team around the table), so the two
+       columns are near equal: the words get the room the old, wider photo took. */
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+    gap: 72px;
     align-items: center;
     min-height: 0.8125vh; 
 }
@@ -868,12 +870,15 @@ section {
     object-fit: cover;
 }
 
-/* Container to enforce full height */
+/* A 2:3 portrait frame. The photo itself is 1:2; the frame shows the part
+   from just above the tallest head to just below the dog's face (see
+   object-position below), on every screen size. */
 .hero-image-wrapper {
     position: relative;
-    width: 85%; /* Updated: Reduced width by 15% (from 100%) */
-    height: 100%; 
-    min-height: 650px;
+    /* Never taller than the screen it opens on: the whole photo is in view
+       beside the headline on a laptop as well as on a large monitor. */
+    width: min(100%, 520px, max(380px, calc((100vh - 150px) * 2 / 3)));
+    aspect-ratio: 2 / 3;
     border-radius: 24px; 
     overflow: hidden;
     box-shadow: 
@@ -888,6 +893,8 @@ section {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    /* 2:3 of a 1:2 photo is three quarters of its height: start 15% down. */
+    object-position: 50% 62%;
     border-radius: 0;
 }
 
@@ -902,15 +909,13 @@ section {
     }
     .hero-image-container {
         order: 2;
-        height: 300px; /* Fixed height for mobile image container */
+        height: auto;
     }
     .hero-image-wrapper {
-        padding-bottom: 0;
-        height: 100%;
-        min-height: 0;
+        width: min(100%, 440px);
     }
-    .hero-image-wrapper .hero-photo {
-        object-position: top;
+    .hero-image-container {
+        justify-content: center;
     }
     .hero-stats {
         justify-content: center;
@@ -2315,13 +2320,8 @@ footer {
         gap: 32px;
     }
 
-    .hero-image-container {
-        height: 260px;
-    }
-
     .hero-image-wrapper {
-        width: 100%;
-        min-height: 260px;
+        width: min(100%, 400px);
     }
 
     .hero-stats {
@@ -2416,12 +2416,8 @@ footer {
     }
 
     /* ── Phase 4: Hero further reduction ─────────────── */
-    .hero-image-container {
-        height: 220px;
-    }
-
     .hero-image-wrapper {
-        min-height: 220px;
+        width: min(100%, 360px);
     }
 
     .hero-layout {

@@ -8,7 +8,7 @@
 | `logo-footer.png` | ClinixSummary wordmark (white on dark) | Footer |
 | `logo-icon.png` | Sharpened logo icon | Favicon |
 | `logo-full.png` | Full logo | Brand asset |
-| `hero-clinician.jpg` | Clinician hero photo | Hero section |
+| `hero-team.jpg` | Hero photo: the team around the table (1120×2240; the frame shows a 2:3 part of it) | Hero section |
 
 ## Third-party Icons (fetched via script)
 
