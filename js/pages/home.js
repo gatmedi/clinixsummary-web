@@ -43,9 +43,11 @@ const HeroSection = `
                 <div class="hero-image-container">
                      <div class="hero-image-wrapper">
                         <img
-                            src="/images/hero-clinician.jpg"
-                            alt="Clinician using tablet for documentation"
+                            src="/images/hero-team.jpg"
+                            alt="A doctor, a physiotherapist, a vet with a beagle and a colleague sharing a relaxed moment in a clinic at the end of the day"
                             class="hero-photo"
+                            width="1120"
+                            height="2240"
                         />
                     </div>
                 </div>
