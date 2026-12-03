@@ -458,7 +458,7 @@
  "models.specialties_desc": "Da cardiologia e da dermatologia à fisioterapia, à terapia ocupacional e à saúde materna e obstétrica — cada especialidade tem o seu próprio módulo ajustado ao domínio. Uma consulta de cardiologia é processada de forma diferente de uma consulta de dermatologia ou de uma avaliação de fisioterapia, porque a linguagem clínica, os padrões de documentação e os requisitos de codificação são profundamente diferentes.",
  "models.speed_desc": "Pipelines de inferência feitos à medida entregam notas estruturadas em menos de um segundo. Sem esperas, sem bloqueios — a documentação acompanha o ritmo da consulta.",
  "nav.capabilities": "Funcionalidades",
- "nav.go_to_console": "Aceder à consola",
+ "nav.go_to_console": "Iniciar sessão",
  "news.aug_desc": "É uma honra termos sido reconhecidos nos Healthcare AI Innovator Awards pelos nossos contributos para a documentação por captura ambiente e para o bem-estar de quem presta cuidados. O júri destacou a nossa abordagem baseada na evidência e o compromisso com a privacidade desde a conceção do produto.",
  "news.aug_title": "ClinixSummary vence prémio de inovação",
  "news.description": "Acompanhe o nosso percurso: novas especialidades, módulos avançados e os marcos importantes da empresa.",
