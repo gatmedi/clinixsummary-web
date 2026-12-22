@@ -34,7 +34,10 @@
  *   22. every data-evidence-id resolves to an approved compliance record in
  *       data/facts.json, that record is inside its review cycle, and the
  *       review date shown on the page matches the store (GEO-CI-005 /
- *       CITE-003 / CITE-007).
+ *       CITE-003 / CITE-007);
+ *   23. every generated page loads js/analytics.js (GA4 lives in that
+ *       module; the measurement ID must be present there, and the
+ *       prerender host must not bake a live gtag.js request into HTML).
  * Exits non-zero with a full report if anything fails.
  */
 import { readFile } from 'node:fs/promises';
@@ -114,6 +117,17 @@ for (const route of CFG.routes) {
 
     // 6. host leakage
     if (/localhost|127\.0\.0\.1/.test(html)) problems.push(`${label}: build-host URL leaked into output`);
+
+    // 23. GA4 loader present; prerender must not inline the Google tag
+    if (!/src="\/js\/analytics\.js(?:\?v=[0-9a-f]+)?"/.test(html)) {
+      problems.push(`${label}: missing js/analytics.js`);
+    }
+    if (/googletagmanager\.com\/gtag\/js/.test(html)) {
+      problems.push(`${label}: prerender baked a live gtag.js request into HTML`);
+    }
+    if (/id="cookie-banner"/.test(html)) {
+      problems.push(`${label}: cookie banner was captured into prerendered HTML`);
+    }
 
     // 7. internal link form (spot check: no un-prefixed known-route hrefs on locale pages)
     if (locale !== CFG.defaultLocale) {
@@ -445,6 +459,22 @@ for (const [rel, wantRobots] of Object.entries(CFG.staticPages || {})) {
   }
   if (existsSync(path.join(ROOT, 'llms.txt'))) {
     problems.push('llms.txt exists at the site root (GEO-CI-010) — it is unratified and unconsumed; crawler policy belongs in build/crawler-policy.json');
+  }
+}
+
+{
+  const analyticsPath = path.join(ROOT, 'js', 'analytics.js');
+  if (!existsSync(analyticsPath)) {
+    problems.push('js/analytics.js is missing');
+  } else {
+    const analyticsSrc = await readFile(analyticsPath, 'utf8');
+    if (!analyticsSrc.includes('G-V468ELHHBD')) {
+      problems.push('js/analytics.js does not contain measurement ID G-V468ELHHBD');
+    }
+  }
+  const shell = await readFile(path.join(ROOT, 'shell.html'), 'utf8');
+  if (!shell.includes('js/analytics.js')) {
+    problems.push('shell.html does not load js/analytics.js');
   }
 }
 

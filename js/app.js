@@ -245,6 +245,10 @@ function router() {
         APP_CONTENT.innerHTML = '<h2>404 Page Not Found</h2>';
     }
 
+    // GA4: History API navigations do not reload the document, so each
+    // router pass reports a page_view after the title/meta update above.
+    if (typeof Analytics !== 'undefined') Analytics.onRouteChange();
+
     document.querySelectorAll('.nav-menu a.nav-link').forEach(link => {
         link.classList.remove('active');
         if (link.getAttribute('href') === path) {
@@ -356,6 +360,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
     router();
     window.addEventListener('popstate', router);
+    if (typeof Analytics !== 'undefined') Analytics.start();
     // Signal (used by the SSG prerenderer and any diagnostics) that the app
     // has fully booted and rendered its first route.
     document.documentElement.setAttribute('data-app-ready', '1');

@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&amp;family=Tajawal:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="/css/styles.css?v=b189e0f444">
+    <link rel="stylesheet" href="/css/styles.css?v=46b7ebbf7f">
 
     <!-- Deployment-aware base path (GitHub Pages subpath vs production root) -->
     <script>
@@ -374,13 +374,20 @@
                     <div class="text-group">
                         <span class="material-symbols-rounded list-item-icon">cookie</span>
                         <h3 data-i18n="privacy_choices.s4_title">Cookie Preferences</h3>
-                        <p data-i18n="privacy_choices.s4_p1">ClinixSummary uses only essential cookies required for authentication and session management. We do not use advertising, marketing or third-party tracking cookies. No action is needed on your part — your browsing is not tracked for advertising purposes.</p>
+                        <p data-i18n="privacy_choices.s4_p1">Essential cookies are used for authentication, session management and language preference. This marketing website also offers optional Google Analytics cookies to measure page visits. Those analytics cookies load only if you allow them. We do not use advertising or marketing cookies. You can allow or reject analytics below, and you can change that choice later.</p>
+                        <div id="analytics-consent-controls" class="analytics-consent-controls">
+                            <p data-cs-consent-status="" data-i18n="privacy_choices.s4_status_unset">You have not chosen yet. Analytics cookies stay off until you allow them.</p>
+                            <div class="analytics-consent-actions">
+                                <button type="button" class="btn-outline" data-cs-consent="denied" data-i18n="privacy_choices.s4_deny">Reject analytics</button>
+                                <button type="button" class="btn-primary" data-cs-consent="granted" data-i18n="privacy_choices.s4_allow">Allow analytics</button>
+                            </div>
+                        </div>
                     </div>
 
                     <div class="text-group">
                         <span class="material-symbols-rounded list-item-icon">analytics</span>
                         <h3 data-i18n="privacy_choices.s5_title">Analytics &amp; Improvement</h3>
-                        <p data-i18n="privacy_choices.s5_p1">We collect anonymised, non-PHI usage analytics (feature usage frequency, session duration, error rates) to improve platform performance and user experience. This data cannot be used to identify individual patients or clinicians. You can opt out of anonymised analytics by contacting our support team.</p>
+                        <p data-i18n="privacy_choices.s5_p1">We collect anonymised, non-PHI usage analytics (feature usage frequency, session duration, error rates) to improve platform performance and user experience. This data cannot be used to identify individual patients or clinicians. Website visit analytics stay off until you allow them on this page. You can also opt out of product analytics by contacting our support team.</p>
                     </div>
 
                     <div class="text-group">
@@ -547,10 +554,11 @@
     <script src="/js/pages/solutions.js?v=5649c0ac0b"></script>
     <script src="/js/pages/capabilities.js?v=d49faeda9c"></script>
     <script src="/js/pages/learn.js?v=8ea04623dc"></script>
-    <script src="/js/pages/other.js?v=b753930773"></script>
+    <script src="/js/pages/other.js?v=0fe4196d0b"></script>
     <script src="/js/pages/compare.js?v=013f5a5bad"></script>
     <script src="/js/seo.js?v=b2dc564895"></script>
-    <script src="/js/app.js?v=20f5de4568"></script>
+    <script src="/js/analytics.js?v=916feba7cd"></script>
+    <script src="/js/app.js?v=a589be51c4"></script>
 
 
 </body></html>

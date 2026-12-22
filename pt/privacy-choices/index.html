@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&amp;family=Tajawal:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="/css/styles.css?v=b189e0f444">
+    <link rel="stylesheet" href="/css/styles.css?v=46b7ebbf7f">
 
     <!-- Deployment-aware base path (GitHub Pages subpath vs production root) -->
     <script>
@@ -374,13 +374,20 @@
                     <div class="text-group">
                         <span class="material-symbols-rounded list-item-icon">cookie</span>
                         <h3 data-i18n="privacy_choices.s4_title">Preferências de cookies</h3>
-                        <p data-i18n="privacy_choices.s4_p1">O ClinixSummary usa apenas os cookies essenciais para autenticação e gerenciamento de sessão. Não usamos cookies de publicidade, de marketing nem de rastreamento de terceiros. Não é preciso fazer nada: sua navegação não é rastreada para fins publicitários.</p>
+                        <p data-i18n="privacy_choices.s4_p1">Cookies essenciais são usados para autenticação, gerenciamento de sessão e preferência de idioma. Este site também oferece cookies opcionais do Google Analytics para medir visitas às páginas. Esses cookies de análise só são carregados se você os autorizar. Não usamos cookies de publicidade nem de marketing. Você pode autorizar ou recusar a análise abaixo e mudar essa escolha depois.</p>
+                        <div id="analytics-consent-controls" class="analytics-consent-controls">
+                            <p data-cs-consent-status="" data-i18n="privacy_choices.s4_status_unset">Você ainda não escolheu. Os cookies de análise permanecem desativados até você autorizá-los.</p>
+                            <div class="analytics-consent-actions">
+                                <button type="button" class="btn-outline" data-cs-consent="denied" data-i18n="privacy_choices.s4_deny">Recusar análise</button>
+                                <button type="button" class="btn-primary" data-cs-consent="granted" data-i18n="privacy_choices.s4_allow">Autorizar análise</button>
+                            </div>
+                        </div>
                     </div>
 
                     <div class="text-group">
                         <span class="material-symbols-rounded list-item-icon">analytics</span>
                         <h3 data-i18n="privacy_choices.s5_title">Dados analíticos e melhoria do produto</h3>
-                        <p data-i18n="privacy_choices.s5_p1">Coletamos dados analíticos de uso anonimizados e sem PHI (frequência de uso dos recursos, duração da sessão, taxas de erro) para melhorar o desempenho e a experiência na plataforma. Esses dados não permitem identificar pacientes nem profissionais. Se preferir não participar dessa coleta anonimizada, é só falar com nossa equipe de suporte.</p>
+                        <p data-i18n="privacy_choices.s5_p1">Coletamos dados analíticos de uso anonimizados e sem PHI (frequência de uso dos recursos, duração da sessão, taxas de erro) para melhorar o desempenho e a experiência na plataforma. Esses dados não permitem identificar pacientes nem profissionais. A análise de visitas do site permanece desativada até você autorizá-la nesta página. Você também pode pedir para não participar das análises do produto falando com nossa equipe de suporte.</p>
                     </div>
 
                     <div class="text-group">
@@ -547,10 +554,11 @@
     <script src="/js/pages/solutions.js?v=5649c0ac0b"></script>
     <script src="/js/pages/capabilities.js?v=d49faeda9c"></script>
     <script src="/js/pages/learn.js?v=8ea04623dc"></script>
-    <script src="/js/pages/other.js?v=b753930773"></script>
+    <script src="/js/pages/other.js?v=0fe4196d0b"></script>
     <script src="/js/pages/compare.js?v=013f5a5bad"></script>
     <script src="/js/seo.js?v=b2dc564895"></script>
-    <script src="/js/app.js?v=20f5de4568"></script>
+    <script src="/js/analytics.js?v=916feba7cd"></script>
+    <script src="/js/app.js?v=a589be51c4"></script>
 
 
 </body></html>

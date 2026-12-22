@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&amp;family=Tajawal:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="/css/styles.css?v=b189e0f444">
+    <link rel="stylesheet" href="/css/styles.css?v=46b7ebbf7f">
 
     <!-- Deployment-aware base path (GitHub Pages subpath vs production root) -->
     <script>
@@ -374,13 +374,20 @@
                     <div class="text-group">
                         <span class="material-symbols-rounded list-item-icon">cookie</span>
                         <h3 data-i18n="privacy_choices.s4_title">تفضيلات ملفات تعريف الارتباط</h3>
-                        <p data-i18n="privacy_choices.s4_p1">لا يستخدم ClinixSummary سوى ملفات تعريف الارتباط الأساسية اللازمة للمصادقة وإدارة الجلسات. ولا نستخدم ملفات تعريف ارتباط إعلانية أو تسويقية، ولا أدوات تتبع من أطراف ثالثة. ولا يلزمك اتخاذ أي إجراء — فتصفحك لا يخضع للتتبع لأغراض إعلانية.</p>
+                        <p data-i18n="privacy_choices.s4_p1">تُستخدم ملفات تعريف الارتباط الأساسية للمصادقة وإدارة الجلسات وتفضيل اللغة. ويقدّم هذا الموقع أيضًا ملفات اختيارية من Google Analytics لقياس زيارات الصفحات. ولا تُحمَّل ملفات التحليلات هذه إلا إذا سمحت بها. ولا نستخدم ملفات تعريف ارتباط إعلانية أو تسويقية. ويمكنك السماح بالتحليلات أو رفضها أدناه، وتغيير هذا الاختيار لاحقًا.</p>
+                        <div id="analytics-consent-controls" class="analytics-consent-controls">
+                            <p data-cs-consent-status="" data-i18n="privacy_choices.s4_status_unset">لم تختر بعد. تبقى ملفات تعريف الارتباط الخاصة بالتحليلات متوقفة حتى تسمح بها.</p>
+                            <div class="analytics-consent-actions">
+                                <button type="button" class="btn-outline" data-cs-consent="denied" data-i18n="privacy_choices.s4_deny">رفض التحليلات</button>
+                                <button type="button" class="btn-primary" data-cs-consent="granted" data-i18n="privacy_choices.s4_allow">السماح بالتحليلات</button>
+                            </div>
+                        </div>
                     </div>
 
                     <div class="text-group">
                         <span class="material-symbols-rounded list-item-icon">analytics</span>
                         <h3 data-i18n="privacy_choices.s5_title">التحليلات والتحسين</h3>
-                        <p data-i18n="privacy_choices.s5_p1">نجمع تحليلات استخدام مُغفَلة الهوية وخالية من المعلومات الصحية المحمية (تكرار استخدام الخصائص، ومدة الجلسة، ومعدلات الأخطاء) لتحسين أداء المنصة وتجربة المستخدم. ولا يمكن استخدام هذه البيانات في تحديد هوية أي مريض أو طبيب. ويمكنك الانسحاب من التحليلات المُغفَلة الهوية بالتواصل مع فريق الدعم.</p>
+                        <p data-i18n="privacy_choices.s5_p1">نجمع تحليلات استخدام مُغفَلة الهوية وخالية من المعلومات الصحية المحمية (تكرار استخدام الخصائص، ومدة الجلسة، ومعدلات الأخطاء) لتحسين أداء المنصة وتجربة المستخدم. ولا يمكن استخدام هذه البيانات في تحديد هوية أي مريض أو طبيب. وتبقى تحليلات زيارات الموقع متوقفة حتى تسمح بها في هذه الصفحة. ويمكنك أيضًا طلب إيقاف تحليلات المنتج بالتواصل مع فريق الدعم.</p>
                     </div>
 
                     <div class="text-group">
@@ -547,10 +554,11 @@
     <script src="/js/pages/solutions.js?v=5649c0ac0b"></script>
     <script src="/js/pages/capabilities.js?v=d49faeda9c"></script>
     <script src="/js/pages/learn.js?v=8ea04623dc"></script>
-    <script src="/js/pages/other.js?v=b753930773"></script>
+    <script src="/js/pages/other.js?v=0fe4196d0b"></script>
     <script src="/js/pages/compare.js?v=013f5a5bad"></script>
     <script src="/js/seo.js?v=b2dc564895"></script>
-    <script src="/js/app.js?v=20f5de4568"></script>
+    <script src="/js/analytics.js?v=916feba7cd"></script>
+    <script src="/js/app.js?v=a589be51c4"></script>
 
 
 </body></html>
