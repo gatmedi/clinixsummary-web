@@ -479,7 +479,7 @@ function PrivacyPolicyPage() {
                 <div class="subpage-header">
                     <span class="kicker" data-i18n="common.legal">Legal</span>
                     <h1 class="subpage-title" data-i18n="privacy_policy.title">Privacy Policy</h1>
-                    <p class="subpage-copy" data-i18n="privacy_policy.intro">Last updated: 1 January 2026. This Privacy Policy explains how GATMEDI Ltd (\u201cClinixSummary\u201d, \u201cwe\u201d, \u201cour\u201d, \u201cus\u201d) collects, uses, discloses and safeguards personal information when you use our platform and services.</p>
+                    <p class="subpage-copy" data-i18n="privacy_policy.intro">Last updated: 22 December 2026. This Privacy Policy explains how GATMEDI Ltd (\u201cClinixSummary\u201d, \u201cwe\u201d, \u201cour\u201d, \u201cus\u201d) collects, uses, discloses and safeguards personal information when you use our platform and services.</p>
                 </div>
 
                 <div style="max-width: 800px;">
@@ -532,7 +532,7 @@ function PrivacyPolicyPage() {
 
                     <div class="text-group">
                         <h3 data-i18n="privacy_policy.s9_title">9. Cookies & Tracking</h3>
-                        <p data-i18n="privacy_policy.s9_p1">Our platform uses essential cookies required for authentication and session management. We use anonymised analytics to measure feature adoption. We do not use advertising cookies or third-party behavioural tracking.</p>
+                        <p data-i18n="privacy_policy.s9_p1">Our platform uses essential cookies required for authentication and session management. With your permission, this marketing website also uses Google Analytics 4 to measure page visits. Analytics cookies load only after you allow them, and you can change that choice at any time on the Privacy choices page. We do not use advertising cookies or third-party behavioural tracking.</p>
                     </div>
 
                     <div class="text-group">
@@ -587,13 +587,20 @@ function PrivacyChoicesPage() {
                     <div class="text-group">
                         <span class="material-symbols-rounded list-item-icon">cookie</span>
                         <h3 data-i18n="privacy_choices.s4_title">Cookie Preferences</h3>
-                        <p data-i18n="privacy_choices.s4_p1">ClinixSummary uses only essential cookies required for authentication and session management. We do not use advertising, marketing or third-party tracking cookies. No action is needed on your part \u2014 your browsing is not tracked for advertising purposes.</p>
+                        <p data-i18n="privacy_choices.s4_p1">Essential cookies are used for authentication, session management and language preference. This marketing website also offers optional Google Analytics cookies to measure page visits. Those analytics cookies load only if you allow them. We do not use advertising or marketing cookies. You can allow or reject analytics below, and you can change that choice later.</p>
+                        <div id="analytics-consent-controls" class="analytics-consent-controls">
+                            <p data-cs-consent-status data-i18n="privacy_choices.s4_status_unset">You have not chosen yet. Analytics cookies stay off until you allow them.</p>
+                            <div class="analytics-consent-actions">
+                                <button type="button" class="btn-outline" data-cs-consent="denied" data-i18n="privacy_choices.s4_deny">Reject analytics</button>
+                                <button type="button" class="btn-primary" data-cs-consent="granted" data-i18n="privacy_choices.s4_allow">Allow analytics</button>
+                            </div>
+                        </div>
                     </div>
 
                     <div class="text-group">
                         <span class="material-symbols-rounded list-item-icon">analytics</span>
                         <h3 data-i18n="privacy_choices.s5_title">Analytics & Improvement</h3>
-                        <p data-i18n="privacy_choices.s5_p1">We collect anonymised, non-PHI usage analytics (feature usage frequency, session duration, error rates) to improve platform performance and user experience. This data cannot be used to identify individual patients or clinicians. You can opt out of anonymised analytics by contacting our support team.</p>
+                        <p data-i18n="privacy_choices.s5_p1">We collect anonymised, non-PHI usage analytics (feature usage frequency, session duration, error rates) to improve platform performance and user experience. This data cannot be used to identify individual patients or clinicians. Website visit analytics stay off until you allow them on this page. You can also opt out of product analytics by contacting our support team.</p>
                     </div>
 
                     <div class="text-group">
