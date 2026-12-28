@@ -122,6 +122,13 @@ async function renderOne(browser, base, locale, route) {
   await page.waitForSelector('html[data-app-ready="1"]', { timeout: 20000 });
   // One settle frame for post-render tweaks (focus handling, banners).
   await page.waitForTimeout(150);
+  // ...and make it a real frame, not a hope. The router's focus handling runs
+  // in requestAnimationFrame (it sets tabindex="-1" on the page heading); on a
+  // loaded machine 150ms can pass without a frame, so the snapshot sometimes
+  // had the attribute and sometimes not - the CI reproducibility gate failed on
+  // exactly that (pt/it/pt-pt organizations, 2026-12-28). Two frames guarantee
+  // every callback queued during the render has run.
+  await page.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))));
 
   const html = await page.evaluate(({ cfg, facts, locale, route, bp, aliasTarget, locList }) => {
     const ORIGIN = cfg.origin;
