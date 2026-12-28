@@ -11,9 +11,9 @@ const HeroSection = `
                     <p class="hero-subtitle" data-i18n="hero.description">ClinixSummary turns every consultation into structured, billing\u2011ready documentation \u2013 in seconds \u2013 so you can reclaim your time for patients, not paperwork.</p>
 
                     <div style="margin-top: 32px; max-width: 400px; background: #fff; padding: 32px; border-radius: 16px; border: 1px solid var(--border-subtle); box-shadow: 0 8px 24px rgba(0,0,0,0.06);">
-                        <h3 style="font-family: var(--font-serif); font-size: 20px; margin-bottom: 12px;" data-i18n="hero.try_title">Try it now</h3>
-                        <p style="font-size: 14px; color: var(--text-secondary); margin-bottom: 20px; line-height: 1.5;" data-i18n="hero.try_desc">No sign-up required. Open the console and experience ClinixSummary with a free trial \u2013 start documenting in seconds.</p>
-                        <button class="btn-primary" style="width: 100%; justify-content: center; border-radius: 8px; font-weight: 600; padding: 12px;" onclick="window.open('${BASE_PATH}/console', '_blank')" data-i18n="hero.try_cta">Try it now</button>
+                        <h3 style="font-family: var(--font-serif); font-size: 20px; margin-bottom: 12px;" data-i18n="hero.try_title">Get started free</h3>
+                        <p style="font-size: 14px; color: var(--text-secondary); margin-bottom: 20px; line-height: 1.5;" data-i18n="hero.try_desc">Create your free account and start documenting in seconds. No credit card needed.</p>
+                        <button class="btn-primary" style="width: 100%; justify-content: center; border-radius: 8px; font-weight: 600; padding: 12px;" onclick="window.open('${BASE_PATH}/register', '_blank')" data-i18n="hero.try_cta">Start free trial</button>
                     </div>
 
                     <div class="hero-stats">
@@ -87,7 +87,7 @@ const CapabilitiesSection = `
             <div class="section-header">
                 <span class="kicker" data-i18n="capabilities.kicker">Capabilities</span>
                 <h2 class="section-title" data-i18n="capabilities.title">The gold standard for clinical documentation.</h2>
-                <p class="section-copy" data-i18n="capabilities.description">ClinixSummary sets the gold standard for clinical documentation. From primary care to orthopaedics, dermatology, paediatrics and beyond \u2013 we capture the nuance of real\u2011world medicine while standardising the structure for continuity of care, coding, and billing.</p>
+                <p class="section-copy" data-i18n="capabilities.description">From primary care to orthopaedics, dermatology, paediatrics and beyond, ClinixSummary captures the nuance of real\u2011world medicine while standardising the structure for continuity of care, coding, and billing.</p>
             </div>
 
             <div class="grid-3">
@@ -139,12 +139,12 @@ const OutcomesSection = `
                 <div class="card">
                     <div class="card-icon material-symbols-rounded">sentiment_satisfied</div>
                     <h3 data-i18n="outcomes.satisfaction_title">Higher patient satisfaction</h3>
-                    <p data-i18n-html="outcomes.satisfaction_desc">In a study of 7,260 physicians across 2.5 million encounters, 47% of patients said their doctor spent less time looking at the computer, and 84% of physicians reported a positive effect on patient communication.<sup style="font-size:10px;color:var(--accent);cursor:help" title="Tierney AA et al. (2024, 2025). NEJM Catalyst Innovations in Care Delivery. doi:10.1056/CAT.23.0404; doi:10.1056/CAT.25.0040">[1]</sup></p>
+                    <p data-i18n-html="outcomes.satisfaction_desc">In a study of 7,260 physicians across 2.5 million encounters, 47% of patients said their doctor spent less time looking at the computer, and 84% of physicians reported a positive effect on patient communication.<sup style="font-size:10px;color:var(--accent);cursor:help" title="Tierney AA et al. (2025). Ambient Artificial Intelligence Scribes: Learnings after 1 Year and over 2.5 Million Uses. NEJM Catalyst. 6(5). doi:10.1056/CAT.25.0040">[1]</sup></p>
                 </div>
                 <div class="card">
                     <div class="card-icon material-symbols-rounded">timer</div>
                     <h3 data-i18n="outcomes.cognitive_title">Reduce cognitive overload</h3>
-                    <p data-i18n-html="outcomes.cognitive_desc">In a multi-site study, clinician burnout decreased from 51.9% to 38.8% after 30 days of AI scribe use (adjusted OR 0.26, P&lt;.001).<sup style="font-size:10px;color:var(--accent);cursor:help" title="Olson KD et al. (2025). Use of Ambient AI Scribes. JAMA Netw Open. 8(10):e2534976. doi:10.1001/jamanetworkopen.2025.34976">[2]</sup> With technology fading into the background, care comes to the foreground.</p>
+                    <p data-i18n-html="outcomes.cognitive_desc">In a multi-site study, clinician burnout decreased from 51.9% to 38.8% after 30 days of AI scribe use (adjusted OR 0.26, P&lt;.001).<sup style="font-size:10px;color:var(--accent);cursor:help" title="Olson KD et al. (2025). Use of Ambient AI Scribes to Reduce Administrative Burden and Professional Burnout. JAMA Netw Open. 8(10):e2534976. doi:10.1001/jamanetworkopen.2025.34976">[2]</sup> With technology fading into the background, care comes to the foreground.</p>
                 </div>
                 <div class="card">
                     <div class="card-icon material-symbols-rounded">payments</div>
@@ -152,6 +152,11 @@ const OutcomesSection = `
                     <p data-i18n="outcomes.revenue_desc">Accurate notes mean fewer coding errors, fewer denials, faster submission, and stronger reimbursement.</p>
                 </div>
             </div>
+            <p class="outcomes-sources" style="margin-top: 24px; font-size: 12px; line-height: 1.6; color: var(--text-secondary);">
+                <span data-i18n="outcomes.sources_label">Sources</span>:
+                <span dir="ltr">[1] <a href="https://doi.org/10.1056/CAT.25.0040" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">Tierney AA et al. Ambient Artificial Intelligence Scribes: Learnings after 1 Year and over 2.5 Million Uses. NEJM Catalyst, 2025.</a></span>
+                <span dir="ltr">[2] <a href="https://doi.org/10.1001/jamanetworkopen.2025.34976" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">Olson KD et al. Use of Ambient AI Scribes to Reduce Administrative Burden and Professional Burnout. JAMA Network Open, 2025.</a></span>
+            </p>
         </div>
     </section>
 `;
@@ -417,7 +422,7 @@ function PricingPage() {
                 <div class="subpage-header" style="margin-bottom: 0;">
                     <span class="kicker" data-i18n="pricing.kicker">Pricing</span>
                     <h1 class="subpage-title" data-i18n="pricing.h1">ClinixSummary pricing</h1>
-                    <p class="subpage-copy" data-i18n-html="pricing.h1_sub">Start free - no credit card, no sign-up to try the console. Transparent credit-based plans, cancel anytime. The same <a href="/ai-medical-scribe">AI medical scribe</a> on every plan.</p>
+                    <p class="subpage-copy" data-i18n-html="pricing.h1_sub">Start free - no credit card needed. Transparent credit-based plans, cancel anytime. The same <a href="/ai-medical-scribe">AI medical scribe</a> on every plan.</p>
                 </div>
             </div>
         </section>
@@ -433,7 +438,7 @@ function PricingPage() {
                     </div>
                     <div class="text-group" style="border-bottom: none;">
                         <h3 data-i18n="pricing.faq2_q" data-faq-q>Is there really a free plan?</h3>
-                        <p class="section-copy" data-i18n="pricing.faq2_a" data-faq-a>Yes. Forever Free gives you full access to the console with 25 credits a month, no credit card required - and you can try the console before creating an account at all.</p>
+                        <p class="section-copy" data-i18n="pricing.faq2_a" data-faq-a>Yes. Forever Free gives you full access to the console with 25 credits a month, no credit card required.</p>
                     </div>
                     <div class="text-group" style="border-bottom: none;">
                         <h3 data-i18n="pricing.faq3_q" data-faq-q>Which currency will I be billed in?</h3>

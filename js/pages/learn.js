@@ -539,7 +539,7 @@ function CaseStudiesPage() {
                     <h2 style="font-family: var(--font-serif); font-size: 32px; margin-bottom: 20px;">Ready to write your own success story?</h2>
                     <p style="color: rgba(255,255,255,0.7); margin-bottom: 20px;">Join practices worldwide that have transformed their documentation workflow with ClinixSummary.</p>
                     <div class="nav-actions" style="justify-content: center;">
-                        <a href="#" class="btn-primary" style="background: var(--accent); color: var(--text-primary);" onclick="window.open('${BASE_PATH}/console', '_blank')">Start Free Trial</a>
+                        <a href="#" class="btn-primary" style="background: var(--accent); color: var(--text-primary);" onclick="window.open('${BASE_PATH}/register', '_blank')" data-i18n="common.start_trial">Start free trial</a>
                         <a href="/contact" class="btn-outline" style="border-color: rgba(255,255,255,0.3); color: #fff;">Contact Sales</a>
                     </div>
                 </div>
@@ -697,7 +697,7 @@ const WP_ARTICLES = [
         "findings": [
             {
                 "heading": "A four-pillar QMS framework",
-                "text": "Clinix QM operates across four pillars: Proactive Quality (error prevention through model design, training methodology, and output validation rules), Reactive Quality (error detection via clinician feedback, automated monitoring, and manual QA review), Continuous Improvement (the Kai-zen loop), and Governance (oversight structures, documentation, and accountability)."
+                "text": "Clinix QM operates across four pillars: Proactive Quality (error prevention through model design, training methodology, and output validation rules), Reactive Quality (error detection via clinician feedback, automated monitoring, and manual QA review), Continuous Improvement (the Kaizen loop), and Governance (oversight structures, documentation, and accountability)."
             },
             {
                 "heading": "Model validation gates before deployment",
@@ -712,7 +712,7 @@ const WP_ARTICLES = [
                 "text": "Every clinician edit, correction, or rating is captured, categorised (e.g. terminology error, section misclassification, missing information), and prioritised for remediation; a dedicated clinical QA team of licensed clinicians conducts manual reviews stratified by specialty, note type, and complexity; and production outputs are continuously monitored for statistical anomalies that trigger automated alerts."
             },
             {
-                "heading": "The Kai-zen loop and tracked metrics",
+                "heading": "The Kaizen loop and tracked metrics",
                 "text": "Findings from all three reactive channels are aggregated weekly into a prioritised improvement backlog addressed in the next model update cycle. Tracked metrics include Clinician Acceptance Rate (target: >95% by end of 2025), Clinical Accuracy Score per specialty, mean edits per note (trending toward zero), critical error rate for medication, allergy, and procedure errors (target: <0.1%), and time from error detection to model fix deployment."
             },
             {
@@ -843,7 +843,7 @@ const WP_ARTICLES = [
                 "text": "Performance is measured on Word Error Rate, a proprietary Clinical Accuracy Score, a Section Completeness Index, Clinician Acceptance Rate, and Specialty Terminology Precision. The paper reports a Clinician Acceptance Rate of >92% across core specialties."
             },
             {
-                "heading": "Kai-zen continuous improvement loop",
+                "heading": "Kaizen continuous improvement loop",
                 "text": "The system operates on a weekly model update cycle in which clinician corrections, edits, and ratings are aggregated and de-identified to refine outputs. The process includes automated detection of systematic errors, prioritised retraining, A/B testing against baseline before deployment, and quarterly reviews by per-specialty clinician advisory panels."
             },
             {
@@ -889,7 +889,7 @@ const WP_ARTICLES = [
             },
             {
                 "heading": "Specialty-aware document assembly",
-                "text": "The Document Assembly Engine generates specialty-appropriate outputs — SOAP notes, procedure notes, therapy summaries, dental charting narratives, psychiatric evaluations, veterinary SOAP, and free-form transcripts — with completeness checks that flag potential omissions before the clinician finalises the note. Templates are refined through what the paper calls the Kai-zen feedback loop."
+                "text": "The Document Assembly Engine generates specialty-appropriate outputs — SOAP notes, procedure notes, therapy summaries, dental charting narratives, psychiatric evaluations, veterinary SOAP, and free-form transcripts — with completeness checks that flag potential omissions before the clinician finalises the note. Templates are refined through what the paper calls the Kaizen feedback loop."
             },
             {
                 "heading": "Cloud-native infrastructure guarantees",

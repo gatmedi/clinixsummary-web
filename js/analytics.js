@@ -21,6 +21,7 @@ const Analytics = (() => {
     let started = false;
     let tagReady = false;
     let lastPageKey = '';
+    let heldBannerReveal = null;
 
     function isPrerender() {
         // build/prerender.mjs binds the static server to 127.0.0.1.
@@ -162,6 +163,29 @@ const Analytics = (() => {
         });
         document.body.appendChild(banner);
         if (typeof I18n !== 'undefined' && I18n.ready) I18n.translatePage();
+        holdOffHeroCta(banner);
+    }
+
+    // The banner must never sit over the hero's "Start free trial" on first
+    // paint. CSS keeps it clear everywhere except very short phones (375x667:
+    // the CTA ends ~120px above the bottom edge). There it waits for the first
+    // scroll or page change. Nothing is lost by waiting: analytics stays off
+    // until the visitor chooses.
+    function holdOffHeroCta(banner) {
+        const cta = document.querySelector('[data-i18n="hero.try_cta"]');
+        if (!cta) return;
+        const a = cta.getBoundingClientRect();
+        const b = banner.getBoundingClientRect();
+        const covers = a.bottom > b.top && a.top < b.bottom && a.right > b.left && a.left < b.right;
+        if (!covers) return;
+        banner.style.display = 'none';
+        const reveal = () => {
+            window.removeEventListener('scroll', reveal);
+            heldBannerReveal = null;
+            banner.style.display = '';
+        };
+        heldBannerReveal = reveal;
+        window.addEventListener('scroll', reveal, { passive: true });
     }
 
     function statusKey(consent) {
@@ -208,7 +232,7 @@ const Analytics = (() => {
         if (document.getElementById('cs-analytics-style')) return;
         const style = document.createElement('style');
         style.id = 'cs-analytics-style';
-        style.textContent = '.cookie-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:10000;background:#fff;border:1px solid #E6E6E6;border-radius:12px;box-shadow:0 12px 32px rgba(9,38,58,.16);font-family:Inter,system-ui,sans-serif;color:#09263a}.cookie-banner-inner{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;padding:16px 18px}.cookie-banner-title{font-size:14px;font-weight:600;margin:0 0 4px}.cookie-banner-body{font-size:13px;line-height:1.5;color:#526675;margin:0;max-width:720px}.cookie-banner-body a{color:#3BC5D6}.cookie-banner-actions{display:flex;flex-wrap:wrap;gap:8px}.cookie-banner .btn-primary,.cookie-banner .btn-outline{padding:10px 18px;border-radius:8px;font-size:14px;font-weight:500;cursor:pointer}.cookie-banner .btn-primary{background:#09263a;color:#fff;border:none}.cookie-banner .btn-outline{background:transparent;color:#09263a;border:1px solid #E6E6E6}@media(max-width:768px){.cookie-banner-inner{flex-direction:column;align-items:stretch}}';
+        style.textContent = '.cookie-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:10000;background:#fff;border:1px solid #E6E6E6;border-radius:12px;box-shadow:0 12px 32px rgba(9,38,58,.16);font-family:Inter,system-ui,sans-serif;color:#09263a}.cookie-banner-inner{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;padding:16px 18px}.cookie-banner-title{font-size:14px;font-weight:600;margin:0 0 4px}.cookie-banner-body{font-size:13px;line-height:1.5;color:#526675;margin:0;max-width:720px}.cookie-banner-body a{color:#3BC5D6}.cookie-banner-actions{display:flex;flex-wrap:wrap;gap:8px}.cookie-banner .btn-primary,.cookie-banner .btn-outline{padding:10px 18px;border-radius:8px;font-size:14px;font-weight:500;cursor:pointer}.cookie-banner .btn-primary{background:#09263a;color:#fff;border:none}.cookie-banner .btn-outline{background:transparent;color:#09263a;border:1px solid #E6E6E6}@media(min-width:1024px){.cookie-banner{inset-inline-start:auto;inset-inline-end:16px;max-width:420px}.cookie-banner-inner{flex-direction:column;align-items:stretch;gap:12px}.cookie-banner-actions{justify-content:flex-end}}@media(max-width:768px){.cookie-banner{left:8px;right:8px;bottom:8px}.cookie-banner-inner{flex-direction:column;align-items:stretch;gap:10px;padding:12px 14px}.cookie-banner-title{display:none}.cookie-banner-body{font-size:12.5px;line-height:1.45}.cookie-banner-actions{flex-wrap:nowrap}.cookie-banner .cookie-banner-actions>*{flex:1;justify-content:center;padding:8px 12px}}@media(max-width:480px){.cookie-banner-inner{padding:10px 12px;gap:8px}.cookie-banner-body{font-size:12px;line-height:1.4}.cookie-banner .cookie-banner-actions>*{padding:6px 10px;font-size:13px}}';
         document.head.appendChild(style);
     }
 
@@ -229,6 +253,7 @@ const Analytics = (() => {
             const banner = bannerEl();
             if (banner) I18n.translatePage();
         }
+        if (heldBannerReveal) heldBannerReveal();
         sendPageView();
         bindPrivacyChoices();
     }

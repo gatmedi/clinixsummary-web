@@ -55,7 +55,7 @@ function CliniciansPage() {
                 <div style="background: var(--bg-subtle); color: var(--text-primary); text-align: center; padding: 40px; border-radius: 12px; margin-top: 60px; border: 1px solid var(--border-subtle);">
                     <h2 style="font-family: var(--font-serif); font-size: 32px; margin-bottom: 20px;" data-i18n="clinicians.cta_title">Start Saving Time and Reclaiming Your Clinical Focus Today.</h2>
                     <div class="nav-actions" style="justify-content: center;">
-                        <a href="#" class="btn-primary" style="background: var(--text-primary); color: white;" onclick="window.open('${BASE_PATH}/console', '_blank')" data-i18n="clinicians.cta_trial">Start My Free Trial</a>
+                        <a href="#" class="btn-primary" style="background: var(--text-primary); color: white;" onclick="window.open('${BASE_PATH}/register', '_blank')" data-i18n="clinicians.cta_trial">Start My Free Trial</a>
                         <a href="/roi-calculator" class="btn-outline" style="border-color: var(--text-primary); color: var(--text-primary);" data-i18n="clinicians.cta_roi">Calculate My ROI</a>
                     </div>
                 </div>

@@ -50,7 +50,7 @@ function ProprietaryModelsPage() {
                 <div style="background: var(--bg-subtle); padding: 28px 32px; border-radius: 12px; margin-bottom: 60px; border: 1px solid var(--border-subtle);">
                     <p style="font-size: 15px; color: var(--text-secondary); line-height: 1.7; margin: 0;" data-i18n="models.callout">
                         <span class="material-symbols-rounded" style="font-size: 20px; vertical-align: middle; margin-inline-end: 8px; color: var(--accent);">engineering</span>
-                        <strong style="color: var(--text-primary);">The effort behind the models:</strong> Building and maintaining 40+ specialty-specific modules requires continuous clinical collaboration, rigorous QA, and weekly refinement cycles. Every module is validated by domain experts before deployment and continuously improved through our Kai-zen feedback loop.
+                        <strong style="color: var(--text-primary);">The effort behind the models:</strong> Building and maintaining 40+ specialty-specific modules requires continuous clinical collaboration, rigorous QA, and weekly refinement cycles. Every module is validated by domain experts before deployment and continuously improved through our Kaizen feedback loop.
                     </p>
                 </div>
 
@@ -105,7 +105,7 @@ function ProprietaryModelsPage() {
                     <div class="card">
                         <div class="card-icon material-symbols-rounded">trending_up</div>
                         <h3 data-i18n="models.learning_title">Continuously Learning</h3>
-                        <p data-i18n="models.learning_desc">Through our Kai-zen programme, models are updated weekly — incorporating clinician feedback, new terminology, and evolving clinical guidelines.</p>
+                        <p data-i18n="models.learning_desc">Through our Kaizen programme, models are updated weekly — incorporating clinician feedback, new terminology, and evolving clinical guidelines.</p>
                     </div>
                     <div class="card">
                         <div class="card-icon material-symbols-rounded">deployed_code</div>
@@ -159,7 +159,7 @@ function ProprietaryModelsPage() {
                     <h2 style="font-family: var(--font-serif); font-size: 36px; margin-bottom: 16px;" data-i18n="models.cta_title">Experience the difference proprietary models make.</h2>
                     <p style="color: rgba(255,255,255,0.7); font-size: 16px; max-width: 560px; margin: 0 auto 28px;" data-i18n="models.cta_desc">See why health systems, solo practitioners, and allied health professionals trust ClinixSummary's purpose-built AI over generic alternatives.</p>
                     <div class="nav-actions" style="justify-content: center;">
-                        <a href="#" class="btn-primary" style="background: var(--accent); color: var(--text-primary); font-weight: 600;" onclick="window.open('${BASE_PATH}/console', '_blank')" data-i18n="models.cta_primary">Try the Console Free</a>
+                        <a href="#" class="btn-primary" style="background: var(--accent); color: var(--text-primary); font-weight: 600;" onclick="window.open('${BASE_PATH}/register', '_blank')" data-i18n="models.cta_primary">Start free trial</a>
                         <a href="/contact" class="btn-outline" style="border-color: rgba(255,255,255,0.3); color: #fff;" data-i18n="models.cta_secondary">Request a Technical Briefing</a>
                     </div>
                 </div>
@@ -237,9 +237,9 @@ function MeticulousNotesPage() {
                 <!-- CTA Banner -->
                 <div style="background: var(--bg-subtle); color: var(--text-primary); text-align: center; padding: 48px 40px; border-radius: 12px; border: 1px solid var(--border-subtle);">
                     <h2 style="font-family: var(--font-serif); font-size: 32px; margin-bottom: 16px;" data-i18n="notes.cta_title">See meticulous notes in action.</h2>
-                    <p style="color: var(--text-secondary); font-size: 16px; max-width: 520px; margin: 0 auto 28px;" data-i18n="notes.cta_desc">Generate your first clinical note in under 60 seconds — no sign-up required.</p>
+                    <p style="color: var(--text-secondary); font-size: 16px; max-width: 520px; margin: 0 auto 28px;" data-i18n="notes.cta_desc">Create your free account and generate your first clinical note in under 60 seconds.</p>
                     <div class="nav-actions" style="justify-content: center;">
-                        <a href="#" class="btn-primary" style="background: var(--text-primary); color: white;" onclick="window.open('${BASE_PATH}/console', '_blank')" data-i18n="notes.cta_primary">Try a Sample Note</a>
+                        <a href="#" class="btn-primary" style="background: var(--text-primary); color: white;" onclick="window.open('${BASE_PATH}/register', '_blank')" data-i18n="notes.cta_primary">Start free trial</a>
                         <a href="/contact" class="btn-outline" style="border-color: var(--text-primary); color: var(--text-primary);" data-i18n="notes.cta_secondary">Talk to Clinical Team</a>
                     </div>
                 </div>
@@ -260,9 +260,9 @@ function KaizenPage() {
 
                 <!-- Header -->
                 <div class="subpage-header">
-                    <span class="kicker" data-i18n="kaizen.kicker">Kai-zen (&#25913;&#21892;)</span>
+                    <span class="kicker" data-i18n="kaizen.kicker">Kaizen (&#25913;&#21892;)</span>
                     <h1 class="subpage-title" data-i18n="kaizen.title">Continuous incremental improvement. Every single week.</h1>
-                    <p class="subpage-copy" data-i18n="kaizen.desc">Kai-zen &#8212; the Japanese principle of "change for the better" &#8212; is not a marketing concept for us. It is our engineering methodology. ClinixSummary's models improve every week through a disciplined cycle of clinician feedback, quality review, and model refinement.</p>
+                    <p class="subpage-copy" data-i18n="kaizen.desc">Kaizen &#8212; the Japanese principle of "change for the better" &#8212; is not a marketing concept for us. It is our engineering methodology. ClinixSummary's models improve every week through a disciplined cycle of clinician feedback, quality review, and model refinement.</p>
                 </div>
 
                 <div style="background: var(--bg-subtle); padding: 28px 32px; border-radius: 12px; margin-bottom: 60px; border: 1px solid var(--border-subtle); text-align: center;">
@@ -290,7 +290,7 @@ function KaizenPage() {
 
                 <!-- The Cycle -->
                 <div class="subpage-header">
-                    <span class="kicker" data-i18n="kaizen.cycle_kicker">The Kai-zen Cycle</span>
+                    <span class="kicker" data-i18n="kaizen.cycle_kicker">The Kaizen Cycle</span>
                     <h3 class="section-title" data-i18n="kaizen.cycle_title">How improvement compounds, week after week.</h3>
                     <p class="section-copy" data-i18n="kaizen.cycle_desc">Each cycle feeds the next. Clinician feedback informs QA priorities, QA findings shape training data selection, and updated models generate better outputs that attract more precise feedback.</p>
                 </div>
@@ -316,10 +316,10 @@ function KaizenPage() {
 
                 <!-- CTA Banner -->
                 <div style="background: var(--text-primary); color: #fff; text-align: center; padding: 48px 40px; border-radius: 12px;">
-                    <h2 style="font-family: var(--font-serif); font-size: 36px; margin-bottom: 16px;" data-i18n="kaizen.cta_title">Join the Kai-zen cycle.</h2>
+                    <h2 style="font-family: var(--font-serif); font-size: 36px; margin-bottom: 16px;" data-i18n="kaizen.cta_title">Join the Kaizen cycle.</h2>
                     <p style="color: rgba(255,255,255,0.7); font-size: 16px; max-width: 520px; margin: 0 auto 28px;" data-i18n="kaizen.cta_desc">Your feedback directly shapes the models. Start using ClinixSummary and become part of the improvement loop that benefits every clinician on the platform.</p>
                     <div class="nav-actions" style="justify-content: center;">
-                        <a href="#" class="btn-primary" style="background: var(--accent); color: var(--text-primary); font-weight: 600;" onclick="window.open('${BASE_PATH}/console', '_blank')" data-i18n="kaizen.cta_primary">Start Free Trial</a>
+                        <a href="#" class="btn-primary" style="background: var(--accent); color: var(--text-primary); font-weight: 600;" onclick="window.open('${BASE_PATH}/register', '_blank')" data-i18n="kaizen.cta_primary">Start Free Trial</a>
                         <a href="/contact" class="btn-outline" style="border-color: rgba(255,255,255,0.3); color: #fff;" data-i18n="kaizen.cta_secondary">Learn More About QA</a>
                     </div>
                 </div>
@@ -415,7 +415,7 @@ function LanguagesPage() {
                     <h2 style="font-family: var(--font-serif); font-size: 36px; margin-bottom: 16px;" data-i18n="lang.cta_title">Document in the language you practise in.</h2>
                     <p style="color: rgba(255,255,255,0.7); font-size: 16px; max-width: 520px; margin: 0 auto 28px;" data-i18n="lang.cta_desc">Try ClinixSummary in your language — or in all of them at once.</p>
                     <div class="nav-actions" style="justify-content: center;">
-                        <a href="#" class="btn-primary" style="background: var(--accent); color: var(--text-primary); font-weight: 600;" onclick="window.open('${BASE_PATH}/console', '_blank')" data-i18n="lang.cta_primary">Try Multilingual Demo</a>
+                        <a href="#" class="btn-primary" style="background: var(--accent); color: var(--text-primary); font-weight: 600;" onclick="window.open('${BASE_PATH}/register', '_blank')" data-i18n="lang.cta_primary">Start free trial</a>
                         <a href="/contact" class="btn-outline" style="border-color: rgba(255,255,255,0.3); color: #fff;" data-i18n="lang.cta_secondary">Request a Language</a>
                     </div>
                 </div>
@@ -496,7 +496,7 @@ function AutoAmbientPage() {
                     <h2 style="font-family: var(--font-serif); font-size: 36px; margin-bottom: 16px;" data-i18n="ambient.cta_title">Experience auto-ambient detection.</h2>
                     <p style="color: rgba(255,255,255,0.7); font-size: 16px; max-width: 520px; margin: 0 auto 28px;" data-i18n="ambient.cta_desc">Try all three modes in a single session. Speak naturally and let the system adapt to you.</p>
                     <div class="nav-actions" style="justify-content: center;">
-                        <a href="#" class="btn-primary" style="background: var(--accent); color: var(--text-primary); font-weight: 600;" onclick="window.open('${BASE_PATH}/console', '_blank')" data-i18n="ambient.cta_primary">Try Auto-Ambient Free</a>
+                        <a href="#" class="btn-primary" style="background: var(--accent); color: var(--text-primary); font-weight: 600;" onclick="window.open('${BASE_PATH}/register', '_blank')" data-i18n="ambient.cta_primary">Start free trial</a>
                         <a href="/contact" class="btn-outline" style="border-color: rgba(255,255,255,0.3); color: #fff;" data-i18n="ambient.cta_secondary">Schedule a Demo</a>
                     </div>
                 </div>
