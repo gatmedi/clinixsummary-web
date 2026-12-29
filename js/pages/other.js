@@ -336,7 +336,7 @@ function SecurityPage() {
                 <div style="background: var(--text-primary); color: #fff; text-align: center; padding: 40px; border-radius: 12px; margin-top: 60px;">
                     <h2 style="font-family: var(--font-serif); font-size: 36px; margin-bottom: 20px;" data-i18n="security.cta_title">Ready to secure your documentation workflow?</h2>
                     <div class="nav-actions" style="justify-content: center;">
-                        <a href="#" class="btn-primary" style="background: #fff; color: var(--text-primary);" onclick="window.open('${BASE_PATH}/console', '_blank')" data-i18n="common.start_trial">Start free trial</a>
+                        <a href="#" class="btn-primary" style="background: #fff; color: var(--text-primary);" onclick="window.open('${BASE_PATH}/register', '_blank')" data-i18n="common.start_trial">Start free trial</a>
                         <a href="/contact" class="btn-outline" style="border-color: rgba(255,255,255,0.3); color: #fff;" data-i18n="common.contact_us">Contact our team</a>
                     </div>
                 </div>
@@ -467,7 +467,7 @@ function CareersPage() {
         + '<div style="background: var(--bg-subtle); padding: 32px; border-radius: 12px; margin-top: 40px; text-align: center; border: 1px solid var(--border-subtle);">'
         + '<h4 style="font-weight: 700; font-size: 20px; margin-bottom: 12px;" data-i18n="careers.no_role_title">Don’t see the right role?</h4>'
         + '<p style="color: var(--text-secondary); margin-bottom: 20px;" data-i18n="careers.no_role_desc">We\u2019re always looking for talented people who are passionate about healthcare and technology. Send us your CV and tell us how you\u2019d like to contribute.</p>'
-        + '<a href="https://clinixsummary.ai/console" class="btn-outline" data-i18n="careers.start_trial">Start Free Trial</a>'
+        + '<a href="https://clinixsummary.ai/register" class="btn-outline" data-i18n="careers.start_trial">Start Free Trial</a>'
         + '</div>'
         + '</div></section>';
 }
@@ -1233,7 +1233,7 @@ function StoryPage() {
                     <h4 style="font-weight: 700; font-size: 24px; margin-bottom: 15px;" data-i18n="story.cta_title">Join us on the journey</h4>
                     <p style="color: var(--text-secondary); margin-bottom: 20px;" data-i18n="story.cta_desc">Whether you\u2019re a clinician, a clinic manager or a healthcare innovator, we invite you to be part of our mission to simplify documentation for all.</p>
                     <div class="nav-actions" style="justify-content: center;">
-                        <a href="#" class="btn-primary" style="background: var(--text-primary); color: white;" onclick="window.open('${BASE_PATH}/console', '_blank')" data-i18n="story.cta_trial">Start free trial</a>
+                        <a href="#" class="btn-primary" style="background: var(--text-primary); color: white;" onclick="window.open('${BASE_PATH}/register', '_blank')" data-i18n="story.cta_trial">Start free trial</a>
                         <a href="/contact" class="btn-outline" data-i18n="common.contact_us">Contact us</a>
                     </div>
                 </div>

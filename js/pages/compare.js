@@ -72,7 +72,7 @@ function comparisonCta() {
                 <div style="background: var(--text-primary); color: #fff; text-align: center; padding: 40px; border-radius: 12px; margin-top: 20px;">
                     <h2 style="font-family: var(--font-serif); font-size: 32px; margin-bottom: 20px;">See the difference on your own dictation.</h2>
                     <div class="nav-actions" style="justify-content: center;">
-                        <a href="#" class="btn-primary" style="background: var(--accent); color: var(--text-primary);" onclick="window.open('${typeof BASE_PATH !== 'undefined' ? BASE_PATH : ''}/console', '_blank')">Start Free</a>
+                        <a href="#" class="btn-primary" style="background: var(--accent); color: var(--text-primary);" onclick="window.open('${typeof BASE_PATH !== 'undefined' ? BASE_PATH : ''}/register', '_blank')" data-i18n="common.start_trial">Start free trial</a>
                         <a href="/contact" class="btn-outline" style="border-color: rgba(255,255,255,0.4); color: #fff;">Talk to us</a>
                     </div>
                 </div>`;

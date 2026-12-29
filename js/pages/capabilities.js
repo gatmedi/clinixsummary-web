@@ -105,7 +105,7 @@ function createCapabilityPage(config) {
 
     const ctaPrimary = config.ctaHref
         ? `<a href="${config.ctaHref}" class="btn-primary" style="background: var(--accent); color: var(--text-primary);"${d('cta_label')}>${config.ctaLabel || 'Start Free Trial'}</a>`
-        : `<a href="#" class="btn-primary" style="background: var(--accent); color: var(--text-primary);" onclick="window.open('${BASE_PATH}/console', '_blank')" ${d('cta_label')}>${config.ctaLabel || 'Start Free Trial'}</a>`;
+        : `<a href="#" class="btn-primary" style="background: var(--accent); color: var(--text-primary);" onclick="window.open('${BASE_PATH}/register', '_blank')" ${d('cta_label')}>${config.ctaLabel || 'Start Free Trial'}</a>`;
 
     return `
         <section class="subpage-container">
@@ -270,7 +270,7 @@ function CapMedicalPage() {
                     <div class="text-group" style="border-bottom: none;">
                         <span class="material-symbols-rounded list-item-icon">savings</span>
                         <h2 class="section-title" style="font-size: 22px;" data-i18n="cap_medical.price_title">Simple pricing</h2>
-                        <p class="section-copy" data-i18n-html="cap_medical.price_desc">Start free — no credit card, no sign-up to try the console — with transparent credit-based plans from $9.99/month. See <a href="/pricing">plans and pricing</a>.</p>
+                        <p class="section-copy" data-i18n-html="cap_medical.price_desc">Start free — no credit card needed — with transparent credit-based plans from $9.99/month. See <a href="/pricing">plans and pricing</a>.</p>
                     </div>
                     <div class="text-group" style="border-bottom: none;">
                         <span class="material-symbols-rounded list-item-icon">compare_arrows</span>
@@ -311,7 +311,7 @@ function CapMedicalPage() {
                 <div style="background: var(--text-primary); color: #fff; text-align: center; padding: 40px; border-radius: 12px; margin-top: 60px;">
                     <h2 style="font-family: var(--font-serif); font-size: 32px; margin-bottom: 20px;" data-i18n="cap_medical.cta_title">Try the AI medical scribe on your next consultation.</h2>
                     <div class="nav-actions" style="justify-content: center;">
-                        <a href="${BASE_PATH}/console" target="_blank" rel="noopener" class="btn-primary" style="background: var(--accent); color: var(--text-primary);" data-i18n="cap_medical.cta_label">Start Free Trial</a>
+                        <a href="${BASE_PATH}/register" target="_blank" rel="noopener" class="btn-primary" style="background: var(--accent); color: var(--text-primary);" data-i18n="cap_medical.cta_label">Start Free Trial</a>
                         <a href="/contact" class="btn-outline" style="border-color: rgba(255,255,255,0.3); color: #fff;" data-i18n="common.contact_sales">Contact Sales</a>
                     </div>
                 </div>
@@ -548,7 +548,7 @@ function CapAlliedHealthPage() {
                 <div style="background: var(--text-primary); color: #fff; text-align: center; padding: 40px; border-radius: 12px; margin-top: 60px;">
                     <h2 style="font-family: var(--font-serif); font-size: 32px; margin-bottom: 20px;" data-i18n="allied.cta_title">Start documenting with purpose-built allied health modules.</h2>
                     <div class="nav-actions" style="justify-content: center;">
-                        <a href="#" class="btn-primary" style="background: var(--accent); color: var(--text-primary);" onclick="window.open('${BASE_PATH}/console', '_blank')" data-i18n="allied.cta_label">Start Free Trial</a>
+                        <a href="#" class="btn-primary" style="background: var(--accent); color: var(--text-primary);" onclick="window.open('${BASE_PATH}/register', '_blank')" data-i18n="allied.cta_label">Start Free Trial</a>
                         <a href="/contact" class="btn-outline" style="border-color: rgba(255,255,255,0.3); color: #fff;" data-i18n="common.contact_us">Contact Sales</a>
                     </div>
                 </div>
@@ -969,7 +969,7 @@ function RadiologyAssistPage() {
             },
         ],
         // ctaHref: '#contact',
-        ctaHref: 'https://clinixsummary.ai/console',
+        ctaHref: 'https://clinixsummary.ai/register',
         ctaTitle: 'Interested in Radiology Assist? Join the beta.',
         ctaLabel: 'Start Free Trial',
     });
@@ -1010,7 +1010,7 @@ function DermatologyAssistPage() {
             },
         ],
         // ctaHref: '#contact',
-        ctaHref: 'https://clinixsummary.ai/console',
+        ctaHref: 'https://clinixsummary.ai/register',
         ctaTitle: 'Interested in Dermatology Assist? Join the beta.',
         ctaLabel: 'Start Free Trial',
     });
@@ -1051,7 +1051,7 @@ function TriageAssistPage() {
             },
         ],
         // ctaHref: '#contact',
-        ctaHref: 'https://clinixsummary.ai/console',
+        ctaHref: 'https://clinixsummary.ai/register',
         ctaTitle: 'Interested in Triage Assist? Join the beta.',
         ctaLabel: 'Start Free Trial',
     });

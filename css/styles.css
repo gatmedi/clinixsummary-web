@@ -1677,10 +1677,77 @@ footer {
     outline: 2px solid var(--accent);
     outline-offset: 2px;
 }
-@media (max-width: 768px) {
+/* The banner must never sit over the hero's "Start free trial". On a laptop
+   (1366 wide, ~650px tall once the browser chrome is taken off) a full-width
+   bar reached up over it, so wide screens get a compact card in the corner
+   AWAY from the hero copy (the end side: right in LTR, left in Arabic). */
+@media (min-width: 1024px) {
+    .cookie-banner {
+        inset-inline-start: auto;
+        inset-inline-end: 16px;
+        max-width: 420px;
+    }
     .cookie-banner-inner {
         flex-direction: column;
         align-items: stretch;
+        gap: 12px;
+    }
+    .cookie-banner-actions {
+        justify-content: flex-end;
+    }
+}
+/* Phones: a compact strip. The title is dropped visually (it still names the
+   dialog for screen readers) and the two buttons share one row. */
+@media (max-width: 768px) {
+    .cookie-banner {
+        left: 8px;
+        right: 8px;
+        bottom: 8px;
+    }
+    .cookie-banner-inner {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        padding: 12px 14px;
+    }
+    .cookie-banner-title {
+        display: none;
+    }
+    .cookie-banner-body {
+        font-size: 12.5px;
+        line-height: 1.45;
+    }
+    .cookie-banner-actions {
+        flex-wrap: nowrap;
+    }
+    .cookie-banner .cookie-banner-actions > * {
+        flex: 1;
+        justify-content: center;
+        padding: 8px 12px;
+    }
+}
+/* Home Outcomes: visible sources for the [1][2] markers. Citations stay in
+   English (the papers' titles), one per line, isolated LTR; in Arabic they
+   align with the page edge rather than the left. */
+.outcomes-sources span[dir="ltr"] {
+    display: block;
+}
+[dir="rtl"] .outcomes-sources span[dir="ltr"] {
+    text-align: right;
+}
+
+@media (max-width: 480px) {
+    .cookie-banner-inner {
+        padding: 10px 12px;
+        gap: 8px;
+    }
+    .cookie-banner-body {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+    .cookie-banner .cookie-banner-actions > * {
+        padding: 6px 10px;
+        font-size: 13px;
     }
 }
 
